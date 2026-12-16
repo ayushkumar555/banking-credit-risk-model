@@ -158,7 +158,7 @@ jupyter notebook
 - Calibrate predicted probabilities, evaluate decision thresholds and assess fairness before any real-world lending application.
 - Remove sensitive credentials and ensure customer data is anonymized before sharing the repository publicly.
 
-## Conclusion
+# Conclusion
 
 This project demonstrates practical skills in SQL-based data extraction, data cleaning, exploratory analysis, feature engineering, imbalanced classification, hyperparameter tuning and model evaluation. The results highlight the importance of evaluating minority-class performance when developing credit default risk models.
 
